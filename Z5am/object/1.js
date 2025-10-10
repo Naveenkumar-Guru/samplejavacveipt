@@ -44,7 +44,6 @@ let student = {
 console.log(student.sEmail);
 console.log(student.sMarks);
 
-console.log("kkkkkk");
 // 5 object destructuring
 let employee = {
   eName: "Kiran Reddy",
@@ -74,4 +73,4 @@ let = {
   PersonalInfo: { Email, Password },
 } = userdata;
 
-console.log()
+console.log();
