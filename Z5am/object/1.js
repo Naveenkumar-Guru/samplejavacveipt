@@ -18,6 +18,9 @@ console.log(person.Name);
 person.age = "25";
 person.city = "Hyd";
 console.log(person);
+//delete keys
+delete person.city;
+console.log(person);
 
 // 2 for...in
 person.email = "naveen@123gmail";
@@ -42,20 +45,19 @@ let student = {
   },
 };
 console.log(student.sEmail);
-console.log(student.sMarks);
+console.log(student.sMarks.java);
 
 // 5 object destructuring
 let employee = {
   eName: "Kiran Reddy",
   eAddress: "Tirupati",
-  ePhNo: "",
+  ePhNo: "123456789",
 };
 let = { eName, eAddress, ePhNo } = employee;
 let = { eName: eName, eAddress: eAddress, ePhNo: ePhNo } = employee;
 console.log(employee.ePhNo);
 
-//Destructuring a Nested Object
-
+//6 Destructuring a Nested Object
 userdata = {
   userID: "101",
   userName: "jaya",
@@ -65,7 +67,6 @@ userdata = {
     Password: "123abc",
   },
 };
-
 let = {
   userID,
   userName,
@@ -73,4 +74,4 @@ let = {
   PersonalInfo: { Email, Password },
 } = userdata;
 
-console.log();
+console.log(userdata.PersonalInfo.Password);

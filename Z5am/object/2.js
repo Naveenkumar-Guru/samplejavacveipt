@@ -19,18 +19,19 @@ for (let key in employees) {
 
 //For Each
 employees.forEach((emp) => {
-  console.log(emp.ePhNo, ":", emp.eName);
+  console.log(emp.ePhNo, ":", emp.eName, "......>", emp);
 });
 
 //Map
 employees.map((emps) => {
-  console.log(emps.eAddress);
+  console.log(emps.eAddress, ">>>>>", emps);
 });
 
 //filter
-let filteEmpdata = employees.filter((emp) => emp.eid >= 101);
+let filteEmpdata = employees.filter((emp) => emp.eid >= 106);
 console.log(filteEmpdata);
-//filter type 2
+
+//filter type 2 by using a function
 let filterdata = employees.filter(function (emp) {
   return emp.eid <= 102;
 });
