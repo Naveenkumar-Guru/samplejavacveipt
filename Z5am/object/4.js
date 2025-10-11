@@ -26,7 +26,7 @@ let employees = [
     name: "Bhavani",
     department: "Finance",
     designation: "Accountant",
-    salary: 60000,
+    salary: 70000,
     location: "puna",
     email: "bhavani@company.com",
     phone: 9988776655,
@@ -37,7 +37,7 @@ let employees = [
     name: "Saravana",
     department: "IT",
     designation: "Backend Developer",
-    salary: 65000,
+    salary: 80000,
     location: "Bng",
     email: "saravana@company.com",
     phone: 9090909090,
@@ -49,7 +49,7 @@ let employees = [
     name: "Jaya ",
     department: "IT",
     designation: "UI/UX Designer",
-    salary: 55000,
+    salary: 90000,
     location: "Hyd",
     email: "jaya.lakshmi@company.com",
     phone: 9786543210,
@@ -57,25 +57,30 @@ let employees = [
   },
 ];
 
-// top 5 most used are usually:
-// map(), filter(), find(), reduce(), sort()
+let empAsc = employees.sort((a, b) => b.salary - a.salary);
+console.log(empAsc);
 
-//1.map
-let empMaping = employees.map((emp) => {
-  console.log(emp);
-});
+//reduce
+let empsal = employees.reduce((sum, emp) => sum + emp.salary, 0);
+console.log(empsal);
 
-//2.filter department, location, salary
-let filteEmpdata = employees.filter(
-  (emp) => emp.location === "Hyd" || emp.salary <= 55000
-);
-console.log(filteEmpdata);
+//adding new emp
+let newEmployee = {
+  eid: 110,
+  name: "Vinod",
+  department: "HR",
+  designation: "Recruiter",
+  salary: 42000,
+  location: "Bangalore",
+  email: "vinod@company.com",
+  phone: 9123456789,
+  joinDate: "2024-02-15",
+};
 
-//3.find
-let empdata = employees.find((emp) => emp.eid === 102);
-console.log(empdata);
+// Updated employees array → camelCase
+let updatedEmployees = [...employees, newEmployee];
+console.log("Updated Employees:", updatedEmployees);
 
-employees.forEach((emp) => {
-  console.log(emp.joinDate);
-});
-
+// Extract all employee IDs → camelCase
+let allEmployeeIds = updatedEmployees.map((emp) => emp.eid);
+console.log("All Employee IDs:", allEmployeeIds);
