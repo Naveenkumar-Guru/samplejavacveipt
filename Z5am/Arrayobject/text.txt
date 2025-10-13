@@ -1,0 +1,12 @@
+| Method      | Use Case                                          |
+| ----------- | ------------------------------------------------- |
+| `forEach()` | Loop to display data on page                      |
+| `map()`     | Extract or transform data (product names, emails) |
+| `filter()`  | Show only available products or employees in IT   |
+| `find()`    | Search for a specific product by ID               |
+| `reduce()`  | Total cart price or sum of marks                  |
+| `sort()`    | Sort by price, rating, or name                    |
+| `some()`    | Check if any product is out of stock              |
+| `every()`   | Check if all employees have completed task        |
+| `splice()`  | Remove sold-out product from array                |
+-------------------------------------------------------------------
